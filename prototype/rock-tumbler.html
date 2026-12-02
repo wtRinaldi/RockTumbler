@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rock Tumbler — prototype</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="logo" id="logo"></div>
+    <div class="spacer"></div>
+    <div class="coins" id="coins"><i class="coin-icon"></i><span id="coinVal">0</span></div>
+    <button class="icon-btn" data-action="modal" data-modal="book" id="bookBtn">📖 Collection <span class="badge"></span></button>
+    <button class="icon-btn" data-action="modal" data-modal="stats">🏆 Stats</button>
+    <button class="icon-btn" data-action="modal" data-modal="settings" title="Settings">⚙</button>
+    <button class="icon-btn" data-action="mute" id="muteBtn" title="Toggle sound">🔊</button>
+  </header>
+
+  <div class="layout">
+    <div class="col">
+      <section class="panel" id="sourcePanel"></section>
+    </div>
+    <div class="col">
+      <section class="panel">
+        <h2><span>Tumblers</span></h2>
+        <div class="machines" id="machines"></div>
+        <div id="tumblerControls"></div>
+      </section>
+      <section class="panel" id="workshopPanel"></section>
+    </div>
+    <div class="col">
+      <section class="panel" id="shelfPanel"></section>
+      <section class="panel" id="requestsPanel"></section>
+    </div>
+  </div>
+</div>
+
+<div class="overlay modal-overlay" id="modal">
+  <div class="modal-box">
+    <div class="modal-head"><h2 id="modalTitle"></h2><button class="icon-btn" data-action="close-modal">✕</button></div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<div class="overlay" id="reveal">
+  <div class="reveal-inner" id="revealInner">
+    <h2 class="reveal-title">The barrel is open!</h2>
+    <p class="reveal-subtitle">Rinse off the slurry to see what you got.</p>
+    <div class="cards" id="cards"></div>
+    <div class="reveal-footer" id="revealFooter"></div>
+    <div class="keyhint">Space / Enter: reveal next · collect</div>
+  </div>
+</div>
+<div class="flash" id="flash"></div>
+<div class="banner" id="banner"></div>
+<canvas id="fx"></canvas>
+<div class="toast" id="toast"></div>
+<div id="achvStack"></div>
+
+<!-- Plain scripts (no modules) so the file opens straight from disk. Order matters. -->
+<script src="js/data.js"></script>
+<script src="js/logic.js"></script>
+<script src="js/platform.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/art.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
