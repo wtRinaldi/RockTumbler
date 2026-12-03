@@ -5,7 +5,10 @@ plain pebbles, polished gems, fossils, or very rare finds.
 
 ## Play the prototype
 
-No build step. Open `prototype/rock-tumbler.html` in a browser (double-click it).
+**Play online:** https://wtrinaldi.github.io/RockTumbler/
+(fast test mode: https://wtrinaldi.github.io/RockTumbler/?fast)
+
+To run locally, no build step is needed. Open `prototype/rock-tumbler.html` in a browser (double-click it).
 
 - Add `?fast` to the URL for 2-second tumbles while testing.
 - Progress saves to `localStorage` in that browser; "Reset save" is under ⚙ Settings.
